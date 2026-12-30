@@ -1,0 +1,166 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f7f8fc;
+  color: #25263a;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 245px;
+  min-height: 100vh;
+  background: #22243b;
+  color: white;
+  padding: 30px 18px;
+  flex-shrink: 0;
+}
+
+.logo {
+  color: #a99afc;
+  font-size: 27px;
+  margin-bottom: 5px;
+}
+
+.sidebar-subtitle {
+  color: #aaaabe;
+  font-size: 13px;
+  margin-bottom: 35px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.nav-item {
+  background: transparent;
+  border: none;
+  color: #d1d1df;
+  text-align: left;
+  padding: 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.nav-item:hover,
+.nav-item.active {
+  background: #7770cf;
+  color: white;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.header {
+  background: white;
+  padding: 22px 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #eeeef4;
+}
+
+.header h1 {
+  margin: 5px 0;
+  font-size: 25px;
+}
+
+.welcome {
+  color: #8989a0;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.profile {
+  background: #efedff;
+  color: #6558c7;
+  padding: 12px 18px;
+  border-radius: 20px;
+}
+
+.page-content {
+  padding: 35px;
+}
+
+.welcome-card {
+  background: linear-gradient(120deg, #7167c9, #a18ce8);
+  color: white;
+  padding: 35px;
+  border-radius: 17px;
+  margin-bottom: 25px;
+}
+
+.welcome-card h2 {
+  font-size: 25px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.dashboard-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #22222208;
+}
+
+.dashboard-card span {
+  font-size: 28px;
+}
+
+.dashboard-card p {
+  color: #85859a;
+}
+
+@media (max-width: 700px) {
+  .app {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    min-height: auto;
+    padding: 15px;
+  }
+
+  .sidebar-subtitle {
+    margin-bottom: 12px;
+  }
+
+  .sidebar nav {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .nav-item {
+    padding: 9px;
+    font-size: 13px;
+  }
+
+  .header {
+    padding: 18px;
+  }
+
+  .page-content {
+    padding: 18px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
